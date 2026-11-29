@@ -7566,13 +7566,14 @@
     "description": "11月30日で、このプラントライフは2周年を迎えました！この1年間について感謝を込めて振り返りました。📚参考資料#114 忙しい時代にポッドキャストAI編集 https://plantlife.chem-fac.com/episodes/114/#134 お知らせ！ビデオポッドキャスト化に書籍出版 https://plantlife.chem-fac.com/episodes/134/#1 自己紹介＆音声配信のトビラ叩いてみた(ものづくり系ポッドキャストの日) https://plantlife.chem-fac.com/episodes/1/#61 子どもが化学に興味をもつにはどうしたら良い...",
     "thumbnail": "https://image.listen.style/p/01jha0bchxcjkzh7627g4cn752/images/mNdtSbHPlospyEc8KhxpGgKjG8pofLcxUe5uWxrN.jpg",
     "duration": "00:37:17",
-    "audio": "https://listen.style/media/episodes/01m8jet7wrw6wd7h5area0w8jh/0",
+    "audio": "https://cdn.listen.style/p/01jha0bchxcjkzh7627g4cn752/audio/published-87b36715-fd01-4cd3-8486-01c0baa37a7a/dGt0xPoMR1T6nMkLfDxtLLmH8JWR5jGDS9XTCqPH.mp3",
     "urls": {
       "listen": "https://listen.style/p/plantlife/145-2nd-anniversary-changes-over-2-years",
       "spotify": "https://open.spotify.com/episode/1dpS5HuNbiGwFiKvjbWMMW",
       "youtube": "https://www.youtube.com/watch?v=tKO1EawTVZA",
       "amazon": "https://music.amazon.co.jp/podcasts/1e2240a9-b053-46b3-b0a9-62b321a6eeb4/episodes/b5685409-f5f5-4f74-bac6-a3d905286690/%E6%8A%80%E8%A1%93%E8%80%85%E3%81%8B%E3%81%AD%E3%81%BE%E3%82%8B%E3%81%AE%E3%80%8C%E3%83%97%E3%83%A9%E3%83%B3%E3%83%88%E3%83%A9%E3%82%A4%E3%83%95%E3%80%8D-145-%E7%A5%9D2%E5%91%A8%E5%B9%B4%EF%BC%812%E5%B9%B4%E9%96%93%E3%81%A7%E3%81%93%E3%82%93%E3%81%AA%E5%A4%89%E5%8C%96%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F%EF%BD%9C%E6%84%9F%E8%AC%9D%E3%82%92%E8%BE%BC%E3%82%81%E3%81%A6",
-      "standfm": "https://stand.fm/episodes/6b0bb11cb1fec1394155b617"
+      "standfm": "https://stand.fm/episodes/6b0bb11cb1fec1394155b617",
+      "apple": "https://podcasts.apple.com/jp/podcast/145-%E7%A5%9D2%E5%91%A8%E5%B9%B4-2%E5%B9%B4%E9%96%93%E3%81%A7%E3%81%93%E3%82%93%E3%81%AA%E5%A4%89%E5%8C%96%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F-%E6%84%9F%E8%AC%9D%E3%82%92%E8%BE%BC%E3%82%81%E3%81%A6/id1789911793?i=1000804665804&uo=4"
     },
     "references": [
       {
@@ -7592,8 +7593,35 @@
         "title": "著書『技術士第一次試験 化学部門 専門科目 テーマ別完全攻略』（Kindle）"
       }
     ],
-    "tags": [],
-    "keywords": [],
+    "tags": [
+      "番組・コラボ企画",
+      "仕事・キャリア"
+    ],
+    "keywords": [
+      "ビデオポッドキャスト",
+      "生成AI",
+      "AI編集",
+      "ファクトチェック",
+      "リスナー属性",
+      "Apple Podcast",
+      "ランキング",
+      "スタンドFM",
+      "LISTEN",
+      "メンバーシップ",
+      "ここだけの話",
+      "rooom",
+      "科学系ポッドキャストの日",
+      "コラボ",
+      "モルマーケット",
+      "PODCAST MIXER 3.0",
+      "ポッドキャストウィークエンド",
+      "収録環境",
+      "SHURE",
+      "MV88+",
+      "ハイパスフィルター",
+      "週2回配信",
+      "書籍執筆"
+    ],
     "thumb_s": "/images/episodes/145-80e9f4757e-400.webp",
     "thumb_l": "/images/episodes/145-80e9f4757e-800.webp"
   }
