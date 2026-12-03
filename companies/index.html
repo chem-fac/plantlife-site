@@ -107,6 +107,12 @@
 }
 
 /* パンくずと「エピソードを探す」の切り替えは styles.css（エピソード一覧と同じ定義を共有する） */
+
+.feature-more-link,
+.feature-more-link a {
+  display: inline-block;
+  max-inline-size: 100%;
+}
 /* 企業から探す
    濃い緑の塗りの箱・淡い緑の面・丸いピル・英字の小見出し・ホバーで動く矢印をやめ、
    白い紙に墨の文字と罫線、緑は番号・リンク・選んでいる物だけにした。
@@ -947,6 +953,14 @@
   }
 }
 
+.co-more {
+  max-width: none;
+}
+
+.co-more > p:first-child {
+  max-width: 760px;
+}
+
   </style>
 </head>
 <body class="article-page co-page">
@@ -1396,7 +1410,12 @@
 
       <aside class="feature-more co-more">
         <p>会社のひとことと旧社名は、各社の公式サイトの会社概要・沿革をもとにまとめています（2026年11月時点）。製品や事業は番組で話した範囲の例で、シェアや優劣を示すものではありません。</p>
-        <p>取り上げてほしい会社があれば、<a href="https://docs.google.com/forms/d/e/1FAIpQLSckO0skaY1Nm-0ekGs3jOiuRt-bIq6RxynOGdK9uZ2_bxj8fA/viewform" target="_blank" rel="noopener">お便り</a>で教えてください。元素から探すなら <a href="/elements/">周期表から探す</a>、受賞から探すなら <a href="/nobel-chemistry/">ノーベル化学賞から探す</a>、すべての回は <a href="/episodes/">エピソード一覧</a> からどうぞ。</p>
+        <p>取り上げてほしい会社があれば、<span class="feature-more-link"><a href="https://docs.google.com/forms/d/e/1FAIpQLSckO0skaY1Nm-0ekGs3jOiuRt-bIq6RxynOGdK9uZ2_bxj8fA/viewform" target="_blank" rel="noopener">お便り</a>で教えてください。</span></p>
+        <p>
+          <span class="feature-more-link">元素から探すなら <a href="/elements/">周期表から探す</a>、</span>
+          <span class="feature-more-link">受賞から探すなら <a href="/nobel-chemistry/">ノーベル化学賞から探す</a>、</span>
+          <span class="feature-more-link">すべての回は <span class="feature-more-link"><a href="/episodes/">エピソード一覧</a> からどうぞ。</span></span>
+        </p>
       </aside>
     </div>
   </main>
