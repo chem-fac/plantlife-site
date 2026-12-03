@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://plantlife.chem-fac.com/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://plantlife.chem-fac.com/start/</loc>
@@ -22,11 +22,15 @@
   </url>
   <url>
     <loc>https://plantlife.chem-fac.com/news/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://plantlife.chem-fac.com/privacy/</loc>
     <lastmod>2026-10-04</lastmod>
+  </url>
+  <url>
+    <loc>https://plantlife.chem-fac.com/news/20261203-rooom-early-access/</loc>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://plantlife.chem-fac.com/news/20261105-molmarket/</loc>
