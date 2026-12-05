@@ -7,10 +7,10 @@
     <title>グッズ | プラントライフ</title>
     <link rel="canonical" href="https://plantlife.chem-fac.com/goods/" />
     <meta name="description"
-        content="プラントライフのグッズ紹介。番組アイコンの50mm角ステッカーを作りました。裏面のQRコードから番組サイトにアクセスできます。イベント会場で配布しています。">
+        content="プラントライフのグッズ紹介。番組アイコンの50mm角ステッカーと、番組のアートワークのしおりを作りました。どちらもQRコードから番組サイトへつながり、イベント会場で配布しています。">
     <meta property="og:site_name" content="プラントライフ">
     <meta property="og:title" content="グッズ | プラントライフ">
-    <meta property="og:description" content="番組アイコンの50mm角ステッカーを作りました。イベント会場で配布しています。">
+    <meta property="og:description" content="番組アイコンの50mm角ステッカーと、番組のアートワークのしおりを作りました。イベント会場で配布しています。">
     <meta property="og:url" content="https://plantlife.chem-fac.com/goods/">
     <meta property="og:image" content="https://plantlife.chem-fac.com/images/ogp-goods.png?v=46ac06d5">
     <meta property="og:type" content="website">
@@ -163,6 +163,12 @@
             line-height: 1.8;
         }
 
+        /* 全部のグッズに当てはまる断り書き。グッズの節と同じ幅にそろえる */
+        .goods-note-all {
+            max-width: 940px;
+            margin-top: 32px;
+        }
+
         .goods-cta {
             margin-top: 40px;
             display: flex;
@@ -225,7 +231,7 @@
             <div class="goods-intro">
                 <p>
                     プラントライフのグッズを紹介します。
-                    番組を聴いてくださる方との接点を、音声だけでなく手に取れる形でも作りたいと思い、まずステッカーを作りました。
+                    番組を聴いてくださる方との接点を、音声だけでなく手に取れる形でも作りたいと思い、まずステッカーを、続いてしおりを作りました。
                 </p>
             </div>
 
@@ -271,13 +277,56 @@
                                 <span class="goods-event-note">Podcast Sticker Wall にて配布</span>
                             </li>
                         </ul>
-                        <p class="goods-note">
-                            現在、通販は行っていません。イベント会場での配布が中心です。
-                            新しい配布の機会や、次のグッズができたときは、<a href="../news/">お知らせ</a>とXでご案内します。
-                        </p>
                     </div>
                 </div>
             </section>
+
+            <section class="goods-item">
+                <h2>プラントライフ しおり</h2>
+
+                <figure class="goods-visual">
+                    <!-- しおりは縦に長いので、狭い画面では左右の余白を詰めた絵に切り替える -->
+                    <picture>
+                        <source media="(max-width: 600px)" srcset="../images/goods_shiori_narrow_800x900.png" width="800"
+                            height="900">
+                        <img src="../images/goods_shiori_1600x900.png"
+                            alt="プラントライフのしおり。表面は番組のアートワーク・キャッチコピー・QRコード、裏面はケムファクの活動の行き先を並べた図とQRコード"
+                            width="1600" height="900" loading="lazy">
+                    </picture>
+                </figure>
+
+                <div class="goods-body">
+                    <p>
+                        表面は番組のアートワークとキャッチコピー、裏面はケムファクのロゴから下りる配管に、活動ごとの行き先の札を並べた図です。
+                        表面のQRコードから番組サイトへ、裏面のQRコードからケムファクの活動の一覧へつながります。
+                    </p>
+
+                    <dl class="goods-spec">
+                        <dt>サイズ</dt>
+                        <dd>32.5×100mm</dd>
+                        <dt>素材</dt>
+                        <dd>コート紙</dd>
+                        <dt>印刷</dt>
+                        <dd>両面カラー</dd>
+                    </dl>
+
+                    <div class="goods-sub">
+                        <h3>配布の予定</h3>
+                        <ul class="goods-events">
+                            <li>
+                                <time datetime="2027-01-17">2027.01.17</time>
+                                <span><a href="https://www.chemicaldaily.co.jp/molmarket" target="_blank" rel="noopener">モルマーケット</a>（大田区産業プラザPiO・京急蒲田）</span>
+                                <span class="goods-event-note">出展予定。しおりを配布します</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <p class="goods-note goods-note-all">
+                現在、通販は行っていません。イベント会場での配布が中心です。
+                新しい配布の機会や、次のグッズができたときは、<a href="../news/">お知らせ</a>とXでご案内します。
+            </p>
 
             <div class="goods-cta">
                 <a href="../news/" class="btn-primary">お知らせを見る</a>
