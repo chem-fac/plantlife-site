@@ -7718,5 +7718,124 @@
     ],
     "thumb_s": "/images/episodes/146-4b68609c00-400.webp",
     "thumb_l": "/images/episodes/146-4b68609c00-800.webp"
+  },
+  {
+    "number": "147",
+    "title": "#147 衝撃から始まる化学反応！メカノケミストリー（#14リメイク）",
+    "pub_date": "2026-12-06",
+    "description": "ボールミルを使った化学反応メカノケミストリーって知っていますか？1年半前に話した話をリメイク回として解説しなおしました！📚参考資料#14 力が化学反応を駆動するメカノケミカル(モノづくり系ポッドキャストの日) https://plantlife.chem-fac.com/episodes/14/Mechanochemistry: A Force of Synthesis｜ACS Central Science https://doi.org/10.1021/acscentsci.6b00277Perspective on Solvent Use in the Pharmaceutical In...",
+    "thumbnail": "https://image.listen.style/p/01jha0bchxcjkzh7627g4cn752/images/hnMQ7gcuiDBv0c0IOzjBNC3OC4uliwe91fKf3ssc.jpg",
+    "duration": "00:27:13",
+    "audio": "https://cdn.listen.style/p/01jha0bchxcjkzh7627g4cn752/audio/published-5df9ecaf-f717-48eb-a681-ce46cd6edcd5/g67NaMcds21lzqXls8zUPlE1KiQVMfCXIVzdCA7F.mp3",
+    "urls": {
+      "listen": "https://listen.style/p/plantlife/mechanochemistry-starting-with-shock-14-remake",
+      "apple": "https://podcasts.apple.com/jp/podcast/147-%E8%A1%9D%E6%92%83%E3%81%8B%E3%82%89%E5%A7%8B%E3%81%BE%E3%82%8B%E5%8C%96%E5%AD%A6%E5%8F%8D%E5%BF%9C-%E3%83%A1%E3%82%AB%E3%83%8E%E3%82%B1%E3%83%9F%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC-14%E3%83%AA%E3%83%A1%E3%82%A4%E3%82%AF/id1789911793?i=1000805918438&uo=4",
+      "spotify": "https://open.spotify.com/episode/6ilVOZHKHLogWcUAUre0ja",
+      "youtube": "https://www.youtube.com/watch?v=eKGbCgFqB0I",
+      "amazon": "https://music.amazon.co.jp/podcasts/1e2240a9-b053-46b3-b0a9-62b321a6eeb4/episodes/45f47e6e-b2a0-4910-a467-b990b15fb71b/null-147-14",
+      "standfm": "https://stand.fm/episodes/6b148e198a3fcc80091ecb8a"
+    },
+    "references": [
+      {
+        "url": "https://doi.org/10.1021/acscentsci.6b00277",
+        "title": "Mechanochemistry: A Force of Synthesis｜ACS Central Science"
+      },
+      {
+        "url": "https://doi.org/10.1021/op060170h",
+        "title": "Perspective on Solvent Use in the Pharmaceutical Industry｜Organic Process Research &amp; Development"
+      },
+      {
+        "url": "https://www.chem-station.com/blog/2026/07/mc.html",
+        "title": "2026年「有機溶媒危機」へのアンサー。北大発・メカノクロスが挑む、溶媒に依存しない新たな合成法 &#xFF1D; “メカノケミカル有機合成”の社会実装｜Chem-Station（ケムステ）"
+      },
+      {
+        "url": "https://www.env.go.jp/content/000392897.pdf",
+        "title": "2024年度の我が国の温室効果ガス排出量及び吸収量（詳細）｜環境省・国立環境研究所"
+      },
+      {
+        "url": "https://www.chem.ucla.edu/~harding/IGOC/N/neat.html",
+        "title": "neat｜Illustrated Glossary of Organic Chemistry（UCLA）"
+      },
+      {
+        "url": "https://www.t.u-tokyo.ac.jp/press/pr2024-10-10-001",
+        "title": "有機溶媒を全く用いず分子触媒によるメカノケミカルアンモニア合成に成功！ ―窒素ガスとセルロースからのアンモニア合成が可能に―｜東京大学大学院工学系研究科"
+      },
+      {
+        "url": "https://zai-amano.or.jp/wp/wp-content/uploads/2024/12/18.takagaki.pdf",
+        "title": "メカノキャタリシスによる廃プラスチックのケミカルリサイクル｜天野工業技術研究所"
+      },
+      {
+        "url": "https://mechanocross.com/",
+        "title": "メカノクロス"
+      },
+      {
+        "url": "https://www.hokudai.ac.jp/news/pdf/250226_pr.pdf",
+        "title": "有機リチウム試薬の簡便かつ環境に優しい合成法の開発｜北海道大学"
+      },
+      {
+        "url": "https://www.aist.go.jp/aist_j/press_release/pr2026/pr20261105/pr20261105.html",
+        "title": "産総研：全固体電池材料の探索を支えるロボット実験システムを開発｜産業技術総合研究所"
+      },
+      {
+        "url": "https://www.kofo.mpg.de/1004511/2025-01-24_Ibuprofen",
+        "title": "In the spin cycle towards sustainability: MPI team achieves mechanochemical production of Ibuprofen Co-Crystals at kilogram scale｜Max-Planck-Institut für Kohlenforschung"
+      },
+      {
+        "url": "https://www.oist.jp/node/46748",
+        "title": "Hidden catalysis: Abrasion transforms common chemistry equipment into reagents｜OIST"
+      },
+      {
+        "url": "https://www.amazon.co.jp/dp/B0HMZ7PPQX?tag=podcast00-22",
+        "title": "著書『技術士第一次試験 化学部門 専門科目 テーマ別完全攻略』（Kindle）"
+      }
+    ],
+    "tags": [
+      "化学反応",
+      "化学工学"
+    ],
+    "keywords": [
+      "メカノケミストリー",
+      "メカノケミカル",
+      "メカノケミカル反応",
+      "ボールミル",
+      "ビーズミル",
+      "溶媒フリー",
+      "無溶媒",
+      "ニート反応",
+      "neat",
+      "有機溶媒",
+      "蒸留",
+      "ナフサ",
+      "中東情勢",
+      "Hard-to-abate",
+      "ハードトゥーアベイト",
+      "CO2排出量",
+      "アンモニア合成",
+      "ハーバーボッシュ法",
+      "セルロース",
+      "水素源",
+      "PET",
+      "ポリエチレンテレフタラート",
+      "ケミカルリサイクル",
+      "メカノクロス",
+      "伊藤肇",
+      "グリニャール試薬",
+      "バーチ還元",
+      "鈴木宮浦クロスカップリング",
+      "有機リチウム試薬",
+      "全固体電池",
+      "産総研",
+      "スケールアップ",
+      "摩耗",
+      "金属混入",
+      "ステンレス",
+      "ニッケル触媒",
+      "コンタミ",
+      "リメイク回",
+      "rooom",
+      "先行公開"
+    ],
+    "thumb_s": "/images/episodes/147-5f273beebe-400.webp",
+    "thumb_l": "/images/episodes/147-5f273beebe-800.webp"
   }
 ]
