@@ -78,6 +78,8 @@ body {
   background: var(--paper);
   color: var(--ink);
   line-height: 1.8;
+  /* 句読点やかっこを詰めない。既定の詰め方では、閉じかっこで終わる文にリンクや数式などの区切りがあると、区切りから後ろが丸ごと次の行へ送られ、右に空白ができる */
+  text-spacing-trim: space-all;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
 }
@@ -402,11 +404,9 @@ time,
 }
 
 .section-lead {
-  max-width: 640px;
   color: var(--ink-2);
   line-height: 1.9;
   margin: -8px 0 20px;
-  word-break: auto-phrase;
   line-break: strict;
 }
 
@@ -460,7 +460,6 @@ time,
 }
 
 .ep-latest-feature-title {
-  max-width: 34em;
   font-size: 1.75rem;
   font-weight: 700;
   line-height: 1.45;
@@ -480,7 +479,6 @@ time,
 }
 
 .ep-latest-feature-desc {
-  max-width: 40em;
   font-size: 1rem;
   line-height: 1.9;
   color: var(--ink);
@@ -1049,10 +1047,9 @@ time,
   line-height: 1.7;
 }
 
-/* 狭い画面では語の切れ目（<wbr>）でだけ折り返す。語が1行に収まらないほど狭いときだけ、語の途中でも折り返す */
+/* 長い語は、欄に収まらないときだけ途中で折る。文節で折る指定は、行の右に空白を作るので外した（2026-12-06） */
 .note-promo-content h3,
 .note-promo-content p {
-  word-break: keep-all;
   overflow-wrap: anywhere;
 }
 
@@ -1100,8 +1097,7 @@ time,
 .about-facts dd {
   margin: 0;
   color: var(--ink);
-  /* 折り返しは読点・中黒・空白の後ろだけ（「おとも／に」と1文字だけ落ちていた） */
-  word-break: keep-all;
+  /* 行の右端まで使って折り返す（文節で折る指定は、行の右に空白を作るので2026-12-06に外した） */
   overflow-wrap: anywhere;
 }
 
@@ -1126,7 +1122,6 @@ time,
   display: flex;
   align-items: flex-start;
   gap: 24px;
-  max-width: 820px;
 }
 
 /* 人物のイラストだけは円で切り抜く */
@@ -1597,7 +1592,6 @@ time,
 }
 
 .timeline {
-  max-width: 760px;
 }
 
 .timeline-item {

@@ -116,16 +116,9 @@
 /* ノーベル化学賞から探す */
 
 /* 入れ物はエピソード一覧・周期表と同じ幅にして、パンくずと「エピソードを探す」の位置をそろえる
-   （ページを切り替えても動かないように）。一覧は読みやすい幅のまま左に寄せる */
+   （ページを切り替えても動かないように）。一覧も入れ物の幅いっぱいに使う（前は852pxで左に寄せていた） */
 .feature-container.nb-container {
   max-width: var(--max-w);
-}
-
-.nb-controls,
-.nb-result,
-.nb-nav,
-.nb-decade {
-  max-width: 852px;
 }
 
 .nb-controls {

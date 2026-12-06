@@ -445,7 +445,6 @@
 }
 
 .feature-head {
-    max-width: 760px;
     margin-bottom: 32px;
 }
 
@@ -459,11 +458,9 @@
 }
 
 .feature-lead {
-    max-width: 640px;
     color: var(--light-secondary);
     line-height: 2;
-    /* 単語の途中で改行しない（対応ブラウザでは文節単位で折り返す） */
-    word-break: auto-phrase;
+    /* 行頭の句読点などの禁則は守り、行の右端まで使って折り返す（文節で折る指定は2026-12-06に外した） */
     line-break: strict;
 }
 
@@ -606,16 +603,8 @@ a.article-tag {
     text-decoration: underline;
 }
 
-/* 記事の題と本文の見出しの折り返しをそろえる（スマホで「96度な／の？」「越え／る」のように最後の数文字だけが
-   次の行に落ちないように）。balance は行の長さをそろえ、auto-phrase は対応ブラウザで文節の切れ目で折り返す */
-.article-title,
-.feature-card-title,
-.article-related-title,
-.article-linkcard-title,
-.article-body h2 {
-    text-wrap: balance;
-    word-break: auto-phrase;
-}
+/* 記事の題と本文の見出しは、行の右端まで使って折り返す。行の長さをそろえる balance と文節で折る auto-phrase は、
+   右に入る幅があっても手前で折って空白を作るので付けない */
 
 .feature-card-desc {
     font-size: 0.9375rem;
@@ -631,7 +620,6 @@ a.article-tag {
 }
 
 .feature-more {
-    max-width: 760px;
     margin-top: 56px;
     padding-top: 16px;
     border-top: 1px solid var(--rule);

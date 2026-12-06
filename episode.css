@@ -804,8 +804,6 @@
 .article-promo-title {
     font-size: 1rem;
     line-height: 1.6;
-    text-wrap: balance;
-    word-break: auto-phrase;
     color: var(--ink);
     text-underline-offset: 3px;
     transition: color var(--t);
