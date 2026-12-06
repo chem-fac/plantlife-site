@@ -1212,8 +1212,10 @@ time,
   border-bottom: 1px solid var(--rule);
 }
 
+/* どのロゴも欄の端に付けない。横長のロゴを欄いっぱいに広げると、左の空きだけが無くなる */
 .related-link-logo {
   height: 56px;
+  padding: 0 12px;
   overflow: hidden;
   display: flex;
   align-items: center;
@@ -1230,7 +1232,7 @@ time,
 .related-link-logo--chemfac img,
 .related-link-logo--monoist img,
 .related-link-logo--membership img {
-  width: 96px;
+  width: 100%;
   height: auto;
 }
 
@@ -1284,6 +1286,7 @@ time,
 
   .related-link-logo {
     height: 44px;
+    padding: 0 8px;
   }
 
   .related-link-logo--tools img,
