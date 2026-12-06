@@ -495,17 +495,19 @@
     color: inherit;
 }
 
+/* 題は文字だけで示すリンクなので、下線を常に引く（2026-12-06。前はマウスを載せたときだけ。決まりは styles.css の goods-events の上の注） */
 .ref-title {
     font-size: 1rem;
     font-weight: 500;
     color: var(--ink);
+    text-decoration: underline;
     text-underline-offset: 3px;
+    text-decoration-thickness: 1px;
     transition: color var(--t);
 }
 
 .ref-link:hover .ref-title {
     color: var(--brand);
-    text-decoration: underline;
 }
 
 .ref-url {

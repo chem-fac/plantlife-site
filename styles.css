@@ -89,6 +89,17 @@ a {
   color: inherit;
 }
 
+/* 文・一覧・表の中で、文字だけで示すリンクには下線を引く（2026-12-06）。
+   前は回の参考資料の題が、マウスを載せたときだけ下線が出る形で、ほかの文と見分けにくかった（episode.css の .ref-title）。
+   ヘッダー・パンくず・フッター・目次・カード・ボタンのように、形でリンクと分かる部品には引かない。
+   記事・お知らせの本文のリンクは、article.css・このファイルの本文の指定に前から下線がある */
+.goods-events a,
+.goods-note a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+
 img {
   max-width: 100%;
   height: auto;
