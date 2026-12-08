@@ -202,7 +202,7 @@
   </url>
   <url>
     <loc>https://plantlife.chem-fac.com/companies/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://plantlife.chem-fac.com/episodes/1/</loc>
@@ -791,5 +791,9 @@
   <url>
     <loc>https://plantlife.chem-fac.com/episodes/147/</loc>
     <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://plantlife.chem-fac.com/episodes/148/</loc>
+    <lastmod>2026-12-09</lastmod>
   </url>
 </urlset>
