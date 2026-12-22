@@ -8135,5 +8135,94 @@
     ],
     "thumb_s": "/images/episodes/150-feadb0d9e5-400.webp",
     "thumb_l": "/images/episodes/150-feadb0d9e5-800.webp"
+  },
+  {
+    "number": "151",
+    "title": "#151 ねじ込む？カチッと差す？いろいろな配管の接続",
+    "pub_date": "2026-12-23",
+    "description": "#ものづくり系ポッドキャストの日 の共通テーマ「接続」に関連する話です。蛇口のねじは締めてもすき間が残るって知っていますか？身近な物から化学プラントまで、配管のつなぎ方を話しました！企画の募集はコチラ https://x.com/sibucho_labo/status/2129868517805847030📚参考資料塩ビ管と給水栓の接続方法及び注意点｜水道技術研究センター https://www.jwrc-net.or.jp/docs/publication-outreach/qa/07-111-2.pdfついうっかりでガス漏れ・引火の事故が！ ガス栓の接続を点検しましょう｜NITE http...",
+    "thumbnail": "https://image.listen.style/p/01jha0bchxcjkzh7627g4cn752/images/O4ndWxKnCULhA1ASWgaBBBGyv8lL4YYpMrSefS9U.jpg",
+    "duration": "00:22:04",
+    "audio": "https://cdn.listen.style/p/01jha0bchxcjkzh7627g4cn752/audio/published-eab0a31a-628c-4b34-bc31-5b104834bf20/L1uGEQbTkascSDL2IrlQX4hVXgNCu6KZTl7apYub.mp3",
+    "urls": {
+      "listen": "https://listen.style/p/plantlife/pipe-connection-types-screw-or-click",
+      "apple": "https://podcasts.apple.com/jp/podcast/151-%E3%81%AD%E3%81%98%E8%BE%BC%E3%82%80-%E3%82%AB%E3%83%81%E3%83%83%E3%81%A8%E5%B7%AE%E3%81%99-%E3%81%84%E3%82%8D%E3%81%84%E3%82%8D%E3%81%AA%E9%85%8D%E7%AE%A1%E3%81%AE%E6%8E%A5%E7%B6%9A/id1789911793?i=1000808933286&uo=4",
+      "spotify": "https://open.spotify.com/episode/6YuO79xggiPvhGYQss2T8V",
+      "youtube": "https://www.youtube.com/watch?v=ikMSViNNxJE",
+      "amazon": "https://music.amazon.co.jp/podcasts/1e2240a9-b053-46b3-b0a9-62b321a6eeb4/episodes/09004166-6040-426b-8aa2-2048cf4f26d3/null-151-"
+    },
+    "references": [
+      {
+        "url": "https://x.com/sibucho_labo/status/2129868517805847030",
+        "title": "企画の募集はコチラ"
+      },
+      {
+        "url": "https://www.jwrc-net.or.jp/docs/publication-outreach/qa/07-111-2.pdf",
+        "title": "塩ビ管と給水栓の接続方法及び注意点｜水道技術研究センター"
+      },
+      {
+        "url": "https://www.nite.go.jp/data/000107661.pdf",
+        "title": "ついうっかりでガス漏れ・引火の事故が！ ガス栓の接続を点検しましょう｜NITE"
+      },
+      {
+        "url": "https://jp.sharp/support/air_con/doc/ac22_36lft_setting.pdf",
+        "title": "ルームエアコン 工事説明書｜シャープ"
+      },
+      {
+        "url": "https://www.jwrc-net.or.jp/docs/publication-outreach/qa/03-104.pdf",
+        "title": "塩ビ管用接着剤の種類と使用時の注意点｜水道技術研究センター"
+      },
+      {
+        "url": "https://www.avitop.co.jp/faq/faq105/",
+        "title": "塩ビ管をTS継手のどこまで差し込めばよいですか｜アビトップ"
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/law/341M50000400053",
+        "title": "一般高圧ガス保安規則｜e-Gov法令検索"
+      },
+      {
+        "url": "https://www.esc.kumamoto-u.ac.jp/chemical/operation_manual/files/c1-3.pdf",
+        "title": "化学物質取扱マニュアル 1-3 器具の取り扱い｜熊本大学"
+      },
+      {
+        "url": "https://www.amazon.co.jp/dp/B0HMZ7PPQX?tag=podcast00-22",
+        "title": "著書『技術士第一次試験 化学部門 専門科目 テーマ別完全攻略』（Kindle）"
+      }
+    ],
+    "tags": [
+      "プラント設備・装置",
+      "安全・トラブル",
+      "番組・コラボ企画"
+    ],
+    "keywords": [
+      "継手",
+      "管継手",
+      "漏れ",
+      "漏洩",
+      "シールテープ",
+      "ねじ込み接続",
+      "パッキン",
+      "ガスケット",
+      "水道管",
+      "蛇口",
+      "ガス栓",
+      "フレア接続",
+      "銅管",
+      "エアコン",
+      "冷媒",
+      "塩ビ管",
+      "接着接合",
+      "フランジ",
+      "ボルト締結",
+      "溶接",
+      "残留応力",
+      "高圧ガス保安法",
+      "毒性ガス",
+      "すり合わせ",
+      "ゴム栓",
+      "ものづくり系ポッドキャストの日"
+    ],
+    "thumb_s": "/images/episodes/151-cd8da3bef7-400.webp",
+    "thumb_l": "/images/episodes/151-cd8da3bef7-800.webp"
   }
 ]
