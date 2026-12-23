@@ -52,6 +52,11 @@
             margin-top: 40px;
         }
 
+        /* キーホルダーの札のQRコードから開く欄。文字の読み込みで行の数が変わっても、見出しが上の帯に隠れないようにする */
+        #keychain {
+            scroll-margin-top: 24px;
+        }
+
         /* 節の始まりは墨の罫線（左の太い色線は使わない。2026-10-18） */
         .goods-item h2 {
             font-size: 1.25rem;
@@ -350,7 +355,6 @@
                         化学プラントのモデルが、しおりになりました。
                         フレアスタック・蒸留塔・円筒タンク・タンクヤードの4種類です。
                         絵はどれも実物の寸法で組んだ3Dモデルから、AIがプログラムで描きました。
-                        空は白インクを下に敷かずに刷っているので、本に挟むとページが透けて見えます。
                     </p>
 
                     <dl class="goods-spec">
@@ -538,7 +542,7 @@
                 </div>
             </section>
 
-            <section class="goods-item">
+            <section class="goods-item" id="keychain">
                 <h2>化学機械のキーホルダー</h2>
 
                 <figure class="goods-visual">
